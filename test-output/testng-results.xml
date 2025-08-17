@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Expected Result = Facebook helps you connect and share with the people in your life.]]>
+    </line>
+    <line>
+      <![CDATA[Actual Result = Facebook helps you connect and share with the people in your life.]]>
+    </line>
+    <line>
+      <![CDATA[Expected Result = Email address or phone number]]>
+    </line>
+    <line>
+      <![CDATA[Actual Result = Email address or phone number]]>
+    </line>
+    <line>
+      <![CDATA[Expected Result = Password]]>
+    </line>
+    <line>
+      <![CDATA[Actual Result = Password]]>
+    </line>
+    <line>
+      <![CDATA[Expected Result = https://www.facebook.com/]]>
+    </line>
+    <line>
+      <![CDATA[Actual Result = https://www.facebook.com/]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-08-17T12:37:56 BST" name="Suite" finished-at="2025-08-17T12:38:00 BST" duration-ms="4634">
+    <groups>
+    </groups>
+    <test started-at="2025-08-17T12:37:56 BST" name="Test" finished-at="2025-08-17T12:38:00 BST" duration-ms="4634">
+      <class name="test.BasicValidation">
+        <test-method signature="WelcomeMessgeValidation()[pri:0, instance:test.BasicValidation@15d49048]" started-at="2025-08-17T12:38:00 BST" name="WelcomeMessgeValidation" finished-at="2025-08-17T12:38:00 BST" duration-ms="162" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Expected Result = Facebook helps you connect and share with the people in your life.]]>
+            </line>
+            <line>
+              <![CDATA[Actual Result = Facebook helps you connect and share with the people in your life.]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- WelcomeMessgeValidation -->
+        <test-method signature="emailPlaceholderlValidation()[pri:0, instance:test.BasicValidation@15d49048]" started-at="2025-08-17T12:38:00 BST" name="emailPlaceholderlValidation" finished-at="2025-08-17T12:38:00 BST" duration-ms="54" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Expected Result = Email address or phone number]]>
+            </line>
+            <line>
+              <![CDATA[Actual Result = Email address or phone number]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- emailPlaceholderlValidation -->
+        <test-method signature="passwordPlaceholderlValidation()[pri:0, instance:test.BasicValidation@15d49048]" started-at="2025-08-17T12:38:00 BST" name="passwordPlaceholderlValidation" finished-at="2025-08-17T12:38:00 BST" duration-ms="38" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Expected Result = Password]]>
+            </line>
+            <line>
+              <![CDATA[Actual Result = Password]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- passwordPlaceholderlValidation -->
+        <test-method signature="urlValidation()[pri:0, instance:test.BasicValidation@15d49048]" started-at="2025-08-17T12:38:00 BST" name="urlValidation" finished-at="2025-08-17T12:38:00 BST" duration-ms="13" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Expected Result = https://www.facebook.com/]]>
+            </line>
+            <line>
+              <![CDATA[Actual Result = https://www.facebook.com/]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- urlValidation -->
+      </class> <!-- test.BasicValidation -->
+      <class name="test.BaseTest">
+        <test-method is-config="true" signature="beforeTest(java.lang.String,java.lang.String)[pri:0, instance:test.BaseTest@f58853c]" started-at="2025-08-17T12:37:56 BST" name="beforeTest" finished-at="2025-08-17T12:38:00 BST" duration-ms="4006" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://www.facebook.com]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method is-config="true" signature="afterTest()[pri:0, instance:test.BaseTest@f58853c]" started-at="2025-08-17T12:38:00 BST" name="afterTest" finished-at="2025-08-17T12:38:00 BST" duration-ms="212" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+      </class> <!-- test.BaseTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
